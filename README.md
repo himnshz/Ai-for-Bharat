@@ -8,7 +8,11 @@ The full codebase for Backend (FastAPI) and Frontend (Next.js + Three.js) has be
 ## 🛠️ Setup Instructions
 
 ### 1. Backend Setup (Python)
-Term 1:
+1. **Environment Variables**:
+   - Copy `backend/.env.example` to `backend/.env`
+   - Fill in your `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, and `AWS_REGION`.
+
+2. **Run Server**:
 ```bash
 cd backend
 python3 -m venv venv
